@@ -454,5 +454,5 @@ if ($Wim) {
 }
 else {
     Write-Host "No USB image found. Serial $Serial will receive $OS from Microsoft"
-    Start-OSDCloud -OSName $OS -OSEdition Enterprise -OSLanguage en-us -OSActivation Volume -ZTI
+    Start-OSDCloud -OSName $OS -OSEdition Pro -OSLanguage en-us -OSActivation Retail -ZTI
 }
